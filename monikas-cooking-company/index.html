@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Monika's Cooking Company</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Playpen+Sans:wght@500&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #ffecd2, #fcb69f);
+      overflow: hidden;
+      position: relative;
+    }
+
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.5em;
+      margin-bottom: 10px;
+      color: #333;
+      text-align: center;
+      text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+    }
+
+    p {
+      font-family: 'Playpen Sans', cursive;
+      font-size: 1.2em;
+      color: #555;
+      margin-bottom: 30px;
+    }
+
+    .links a {
+      display: block;
+      width: 200px;
+      text-align: center;
+      margin: 10px 0;
+      padding: 12px 0;
+      background: #ff7043;
+      color: white;
+      text-decoration: none;
+      border-radius: 25px;
+      font-family: 'Playpen Sans', cursive;
+      font-size: 1.1em;
+      transition: 0.3s;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .links a:hover {
+      background: #ff5722;
+      transform: scale(1.05);
+      box-shadow: 0 6px 14px rgba(0,0,0,0.25);
+    }
+
+    .emoji {
+      position: absolute;
+      bottom: -40px;
+      font-size: 1.5em;
+      animation: float 6s linear infinite;
+      opacity: 0.8;
+    }
+
+    @keyframes float {
+      0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+      }
+    }
+
+    .spark {
+      position: absolute;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: gold;
+      animation: spark 0.8s ease-out;
+    }
+
+    @keyframes spark {
+      0% { transform: scale(1); opacity: 1; }
+      100% { transform: scale(3); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+  <h1>Monika's Cooking Company</h1>
+  <p>Tap below to connect with us 👇</p>
+
+  <div class="links">
+    <a href="https://www.youtube.com/@MonikasCookingCompany" target="_blank">YouTube</a>
+    <a href="https://www.instagram.com/monikascookingcompany" target="_blank">Instagram</a>
+    <a href="https://www.zomato.com/ncr/monikas-cooking-company" target="_blank">Zomato</a>
+  </div>
+
+  <script>
+    const emojis = ['🍛','🍲','🥗','🍞','🍕','🥘','🍩','🍪','🍰'];
+    function createEmoji() {
+      const emoji = document.createElement('div');
+      emoji.classList.add('emoji');
+      emoji.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+      emoji.style.left = Math.random() * 100 + 'vw';
+      emoji.style.animationDuration = 4 + Math.random() * 4 + 's';
+      document.body.appendChild(emoji);
+      setTimeout(() => emoji.remove(), 7000);
+    }
+    setInterval(createEmoji, 500);
+
+    const links = document.querySelectorAll('.links a');
+    links.forEach(link => {
+      link.addEventListener('click', e => {
+        const x = e.clientX;
+        const y = e.clientY;
+        const spark = document.createElement('div');
+        spark.classList.add('spark');
+        spark.style.left = `${x}px`;
+        spark.style.top = `${y}px`;
+        document.body.appendChild(spark);
+        setTimeout(() => spark.remove(), 800);
+      });
+    });
+  </script>
+</body>
+</html>
