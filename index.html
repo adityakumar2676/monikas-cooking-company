@@ -3,130 +3,152 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Monika's Cooking Company</title>
-
-  <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Playpen+Sans:wght@500&display=swap" rel="stylesheet">
-
-  <style>
-    body {
-      margin: 0;
-      padding: 0;
-      height: 100vh;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      background: linear-gradient(135deg, #ffecd2, #fcb69f);
-      overflow: hidden;
-      position: relative;
-    }
-
-    h1 {
-      font-family: 'Playfair Display', serif;
-      font-size: 2.5em;
-      margin-bottom: 10px;
-      color: #333;
-      text-align: center;
-      text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
-    }
-
-    p {
-      font-family: 'Playpen Sans', cursive;
-      font-size: 1.2em;
-      color: #555;
-      margin-bottom: 30px;
-    }
-
-    .links a {
-      display: block;
-      width: 200px;
-      text-align: center;
-      margin: 10px 0;
-      padding: 12px 0;
-      background: #ff7043;
-      color: white;
-      text-decoration: none;
-      border-radius: 25px;
-      font-family: 'Playpen Sans', cursive;
-      font-size: 1.1em;
-      transition: 0.3s;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
-    }
-
-    .links a:hover {
-      background: #ff5722;
-      transform: scale(1.05);
-      box-shadow: 0 6px 14px rgba(0,0,0,0.25);
-    }
-
-    .emoji {
-      position: absolute;
-      bottom: -40px;
-      font-size: 1.5em;
-      animation: float 6s linear infinite;
-      opacity: 0.8;
-    }
-
-    @keyframes float {
-      0% { transform: translateY(0) rotate(0deg); opacity: 1; }
-      100% { transform: translateY(-110vh) rotate(360deg); opacity: 0; }
-    }
-
-    .spark {
-      position: absolute;
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: gold;
-      animation: spark 0.8s ease-out;
-    }
-
-    @keyframes spark {
-      0% { transform: scale(1); opacity: 1; }
-      100% { transform: scale(3); opacity: 0; }
-    }
-  </style>
+  <title>Monika’s Cooking Company | Home-Style Pure Veg Food</title>
+  <meta name="description" content="Official information hub of Monika’s Cooking Company – cloud kitchen, daily tiffin service, and recipe content. Pure veg, ghar-ka khana." />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <h1>Monika's Cooking Company</h1>
-  <p>Tap below to connect with us 👇</p>
 
-  <div class="links">
-    <a href="https://youtube.com/@monika_cooking.company?si=tpPMkPI7zHKIBoHh" target="_blank">YouTube</a>
-    <a href="https://www.instagram.com/monikas._kitchen?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank">Instagram</a>
-    <a href="https://link.zomato.com/xqzv/rshare?id=11617854230563012" target="_blank">Zomato</a>
-    <a href="https://www.swiggy.com/direct/brand/716514?source=swiggy-direct&subSource=generic" target="_blank">Swiggy</a> <!-- NEW BUTTON ADDED -->
-    <a href="https://wa.me/918700055807" target="_blank">WhatsApp Business</a>
+<header class="header">
+  <div class="container">
+    <h1 data-key="brandName">Monika’s Cooking Company</h1>
+    <p data-key="tagline">Ghar ka Swaad – Dil se Bana Khana</p>
 
+    <button id="langToggle" class="lang-btn">हिंदी में जानकारी के लिए यहाँ दबाएँ</button>
+  </div>
+</header>
+
+<section class="hero container">
+  <h2 data-key="heroTitle">Home-Style Pure Veg Food You Can Trust</h2>
+  <p data-key="heroDesc">
+  Cloud Kitchen • Daily Tiffin Service • Food Recipe Content  
+  <br/>Serving fresh, hygienic ghar-ka khana in Govindpuram, Ghaziabad.
+  </p>
+
+
+  <div class="cta-buttons">
+    <a href="#tiffin" class="btn primary">Tiffin Service</a>
+    <a href="#cloud" class="btn secondary">Order Online</a>
+    <a href="#recipes" class="btn outline">Watch Recipes</a>
+  </div>
+</section>
+
+<section class="services container">
+  <div class="service-card">
+    <h3>🍽 Cloud Kitchen</h3>
+    <p id="cloud-short">
+      Monika’s Kitchen is a cloud kitchen serving fresh, ghar-style food made with care, hygiene, and consistency—delivered straight to your home.
+    </p>
+    <div class="links">
+      <a href="https://link.zomato.com/xqzv/rshare?id=11660492830563f94" target="_blank">Order on Zomato</a>
+      <a href="https://www.swiggy.com/direct/brand/716514?source=swiggy-direct&subSource=generic" target="_blank">Order on Swiggy</a>
+    </div>
   </div>
 
-  <script>
-    const emojis = ['🍛','🍲','🥗','🍞','🍕','🥘','🍩','🍪','🍰'];
-    function createEmoji() {
-      const emoji = document.createElement('div');
-      emoji.classList.add('emoji');
-      emoji.textContent = emojis[Math.floor(Math.random() * emojis.length)];
-      emoji.style.left = Math.random() * 100 + 'vw';
-      emoji.style.animationDuration = 4 + Math.random() * 4 + 's';
-      document.body.appendChild(emoji);
-      setTimeout(() => emoji.remove(), 7000);
-    }
-    setInterval(createEmoji, 500);
+  <div class="service-card">
+    <h3>📦 Tiffin Service</h3>
+    <p>
+      Daily pure-veg tiffin service for students, working professionals, families, and elderly.
+    </p>
+    <a href="#tiffin" class="link">View Details →</a>
+  </div>
 
-    const links = document.querySelectorAll('.links a');
-    links.forEach(link => {
-      link.addEventListener('click', e => {
-        const x = e.clientX;
-        const y = e.clientY;
-        const spark = document.createElement('div');
-        spark.classList.add('spark');
-        spark.style.left = `${x}px`;
-        spark.style.top = `${y}px`;
-        document.body.appendChild(spark);
-        setTimeout(() => spark.remove(), 800);
-      });
-    });
-  </script>
+  <div class="service-card">
+    <h3>📺 Recipe Content</h3>
+    <p>
+      Traditional recipes, quick meals, and honest cooking content.
+    </p>
+    <a href="#recipes" class="link">Visit Channels →</a>
+  </div>
+</section>
+
+<section id="cloud" class="section container">
+  <h2>Cloud Kitchen (Online Orders Only)</h2>
+  <ul class="info-list">
+    <li>Pure Veg Home-Style North Indian Food</li>
+    <li>Hygienic, freshly prepared meals</li>
+    <li>Available only on delivery platforms</li>
+  </ul>
+
+  <div class="cta-buttons">
+    <a href="https://link.zomato.com/xqzv/rshare?id=11660492830563f94" target="_blank" class="btn primary">Order on Zomato</a>
+    <a href="https://www.swiggy.com/direct/brand/716514?source=swiggy-direct&subSource=generic" target="_blank" class="btn primary">Order on Swiggy</a>
+  </div>
+</section>
+
+<section id="tiffin" class="section container highlight">
+  <h2>Monika’s Tiffin Service</h2>
+  <p class="subtext">
+    Simple, ghar-ka khana cooked fresh every day — no factory food, no shortcuts.
+  </p>
+
+  <div class="grid">
+    <div>
+      <h4>Meals & Timing</h4>
+      <p>Lunch: 12:00 PM – 2:00 PM<br/>Dinner: 7:00 PM – 9:00 PM</p>
+      <p>Menu: 2 Roti + Sabji + Dal + Rice</p>
+    </div>
+
+    <div>
+      <h4>Pricing</h4>
+      <p>
+        ₹2500/month – 1 meal per day<br/>
+        ₹5000/month – 2 meals per day
+      </p>
+      <p>Trial: ₹100 for 2 days</p>
+    </div>
+
+    <div>
+      <h4>Delivery</h4>
+      <p>Daily delivery<br/>Govindpuram (outside area – confirm first)</p>
+    </div>
+
+    <div>
+      <h4>Rules</h4>
+      <p>Pure Veg only<br/>Limited customization<br/>No non-veg at all</p>
+    </div>
+  </div>
+
+  <p class="quote">
+    “This tiffin service is best for people who want simple, ghar-ka khana every day without worrying about cooking, hygiene, or consistency.”
+  </p>
+
+  <a href="https://wa.me/918700055807?text=Hello%20I%20want%20to%20know%20about%20your%20tiffin%20service" class="btn primary">Enquire on WhatsApp</a>
+</section>
+
+<section id="recipes" class="section container">
+  <h2>Recipe Content & Social Media</h2>
+  <p>Learn traditional and quick recipes with honest cooking.</p>
+
+  <div class="social-buttons">
+  <a href="https://youtube.com/@monika_cooking.company" target="_blank" class="btn social youtube">
+    📺 YouTube
+  </a>
+  <a href="https://www.instagram.com/monikas.cooking.company" target="_blank" class="btn social instagram">
+    📸 Instagram
+  </a>
+  <a href="https://www.facebook.com/share/1DNmFKoqQH/" target="_blank" class="btn social facebook">
+    📘 Facebook
+  </a>
+</div>
+
+</section>
+
+<section class="section container">
+  <h2>About Monika’s Cooking Company</h2>
+  <p id="about-text">
+    Monika’s Cooking Company was started to serve simple, ghar-ka food made with care, not factory-style meals.
+    Most online food feels rushed or artificial — this is about taste, hygiene, and consistency.
+    Just honest food, cooked the right way.
+  </p>
+</section>
+
+<footer class="footer">
+  <p>📍 Govindpuram, Ghaziabad (2–3 km radius)</p>
+  <p>📞 <a href="tel:+918700055807">+91 8700055807</a></p>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
+
