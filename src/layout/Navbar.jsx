@@ -204,7 +204,7 @@ const Navbar = () => {
 
                             <div className="navbar__drawer-footer">
                                 <motion.a
-                                    href="#order"
+                                    href="https://wa.me/918700055807"
                                     className="navbar__drawer-cta"
                                     onClick={() => setIsMobileMenuOpen(false)}
                                     variants={buttonInteraction}
