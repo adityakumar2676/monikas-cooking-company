@@ -48,70 +48,85 @@ src/
 ├── styles/
 ├── App.jsx
 └── main.jsx
+```
 
-Key Implementation Details
-Component-Based Architecture
+## Key Implementation Details
+
+### Component-Based Architecture
 
 The interface is divided into reusable components for elements such as food cards, menu cards, plan cards, testimonials, FAQs, navigation, and footer content.
 
-Data-Driven Content
+### Data-Driven Content
 
 Menu items, plans, testimonials, FAQs, services, and other business information are maintained separately from the presentation layer to keep the UI easier to maintain.
 
-Responsive Design
+### Responsive Design
 
 The website is structured to adapt across desktop, tablet, and mobile screen sizes.
 
-Real-World Requirements
+### Real-World Requirements
 
 Unlike a purely conceptual portfolio project, this website was developed around the requirements of an actual operating food business.
 
 The implementation focuses on presenting:
 
-Food offerings
-Meal plans
-Business information
-Customer trust signals
-Contact information
-A clear path for potential customers to explore the service
-Live Website
+- Food offerings
+- Meal plans
+- Business information
+- Customer trust signals
+- Contact information
+- A clear path for potential customers to explore the service
 
-Visit Monika's Kitchen
+## Live Website
 
-Screenshots
+[Visit Monika's Kitchen](https://monikas-kitchen.netlify.app/)
+
+## Screenshots
 
 Screenshots will be added after the current visual refinement pass.
 
-Getting Started
-Prerequisites
-Node.js
-npm
-Installation
+## Getting Started
+
+### Prerequisites
+
+- Node.js
+- npm
+
+### Installation
+
+```bash
 git clone https://github.com/adityakumar2676/monikas-cooking-company.git
 cd monikas-cooking-company
 npm install
-Run Locally
+```
+
+### Run Locally
+
+```bash
 npm run dev
+```
 
 The development server will provide a local URL in the terminal.
 
-Project Status
+## Project Status
 
-Deployed and maintained.
+**Deployed and maintained.**
 
 The project was migrated from the original static implementation to a React-based frontend and is currently deployed on Netlify.
 
-Future Improvements
-Online ordering integration
-Backend-driven menu and plan management
-Customer inquiry and order management
-Additional performance and accessibility improvements
-Author
+## Future Improvements
 
-Aditya Kumar
+- Online ordering integration
+- Backend-driven menu and plan management
+- Customer inquiry and order management
+- Additional performance and accessibility improvements
+
+## Author
+
+**Aditya Kumar**
 
 Frontend Developer focused on React and JavaScript.
 
-Portfolio: https://adityakr-26.netlify.app/
-GitHub: https://github.com/adityakumar2676
-LinkedIn: https://linkedin.com/in/adityakumar2676
+- Portfolio: https://adityakr-26.netlify.app/
+- GitHub: https://github.com/adityakumar2676
+- LinkedIn: https://linkedin.com/in/adityakumar2676
