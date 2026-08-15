@@ -1,16 +1,117 @@
-# React + Vite
+# Monika's Kitchen
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+> A real-world restaurant website built with React and Vite for a home-style vegetarian cloud kitchen.
 
-Currently, two official plugins are available:
+## Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Monika's Kitchen is a responsive website built for a real operating food business offering home-style vegetarian meals and tiffin services.
 
-## React Compiler
+The project was developed to present the business, menu, meal plans, reviews, FAQs, and contact information through a structured and responsive web experience.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the Oxlint configuration
+- Responsive multi-page website
+- Home page with featured meals, trust indicators, and testimonials
+- Full menu with categorized food items
+- Tiffin and meal plan presentation
+- Customer reviews section
+- FAQ section
+- Contact and business information
+- Reusable React components
+- Responsive navigation
+- Interactive UI animations
+- Deployed on Netlify
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Tech Stack
+
+- React
+- JavaScript (ES6+)
+- Vite
+- CSS
+- React Router
+- Framer Motion
+
+## Project Structure
+
+The project follows a component-based React architecture organized around reusable components, pages, sections, and data.
+
+```text
+src/
+├── components/
+│   ├── Footer/
+│   ├── Navbar/
+│   └── reusable components
+├── data/
+├── layout/
+├── pages/
+├── sections/
+├── styles/
+├── App.jsx
+└── main.jsx
+
+Key Implementation Details
+Component-Based Architecture
+
+The interface is divided into reusable components for elements such as food cards, menu cards, plan cards, testimonials, FAQs, navigation, and footer content.
+
+Data-Driven Content
+
+Menu items, plans, testimonials, FAQs, services, and other business information are maintained separately from the presentation layer to keep the UI easier to maintain.
+
+Responsive Design
+
+The website is structured to adapt across desktop, tablet, and mobile screen sizes.
+
+Real-World Requirements
+
+Unlike a purely conceptual portfolio project, this website was developed around the requirements of an actual operating food business.
+
+The implementation focuses on presenting:
+
+Food offerings
+Meal plans
+Business information
+Customer trust signals
+Contact information
+A clear path for potential customers to explore the service
+Live Website
+
+Visit Monika's Kitchen
+
+Screenshots
+
+Screenshots will be added after the current visual refinement pass.
+
+Getting Started
+Prerequisites
+Node.js
+npm
+Installation
+git clone https://github.com/adityakumar2676/monikas-cooking-company.git
+cd monikas-cooking-company
+npm install
+Run Locally
+npm run dev
+
+The development server will provide a local URL in the terminal.
+
+Project Status
+
+Deployed and maintained.
+
+The project was migrated from the original static implementation to a React-based frontend and is currently deployed on Netlify.
+
+Future Improvements
+Online ordering integration
+Backend-driven menu and plan management
+Customer inquiry and order management
+Additional performance and accessibility improvements
+Author
+
+Aditya Kumar
+
+Frontend Developer focused on React and JavaScript.
+
+Portfolio: https://adityakr-26.netlify.app/
+GitHub: https://github.com/adityakumar2676
+LinkedIn: https://linkedin.com/in/adityakumar2676
